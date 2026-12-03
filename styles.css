@@ -94,65 +94,7 @@ th[scope="row"] { text-align: left; }
 .certificate-layout { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; }
 .certificate-layout p:not(.eyebrow) { color: var(--muted); line-height: 1.65; }
 figure { margin: 0; }
-.badge {
-  --shield: shape(
-    from 50% 1%,
-    curve to 90% 15% with 66% 1% / 84% 8%,
-    curve to 96% 58% with 95% 26% / 99% 44%,
-    curve to 83% 85% with 94% 69% / 90% 79%,
-    curve to 50% 99% with 74% 92% / 56% 99%,
-    curve to 17% 85% with 44% 99% / 26% 92%,
-    curve to 4% 58% with 10% 79% / 6% 69%,
-    curve to 10% 15% with 1% 44% / 5% 26%,
-    curve to 50% 1% with 16% 8% / 34% 1%,
-    close
-  );
-  width: min(100%, 400px);
-  aspect-ratio: 1;
-  margin-inline: auto;
-  padding: clamp(12px, 2vw, 23px);
-  display: grid;
-  border-radius: 40% 40% 49% 49% / 22% 22% 68% 68%;
-  clip-path: var(--shield);
-  background: linear-gradient(125deg, #86541b, #ffe5a0 22%, #b07d33 44%, #f5d686 65%, #875821 92%);
-  text-align: center;
-}
-.badge-face {
-  display: grid;
-  grid-template-rows: 1fr auto 1.34fr;
-  justify-items: center;
-  align-items: center;
-  overflow: hidden;
-  border-radius: inherit;
-  clip-path: var(--shield);
-  background: linear-gradient(140deg, #fffdf8, #f3eadc);
-  color: var(--navy);
-}
-.badge-emblem {
-  align-self: end;
-  margin-bottom: 12px;
-  padding: 6px 11px 9px;
-  clip-path: polygon(0 10%, 50% 0, 100% 10%, 94% 64%, 75% 85%, 50% 100%, 25% 85%, 6% 64%);
-  background: linear-gradient(135deg, #ebc575, #925b1e);
-  color: #fff;
-  font-size: 19px;
-  font-weight: 700;
-}
-.badge-title {
-  width: 100%;
-  border-block: 2px solid #c69b50;
-  padding: 12px 4px;
-  background: #101419;
-  color: #fff3da;
-  font-size: clamp(19px, 4.8vw, 31px);
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -.035em;
-}
-.badge-brand { display: grid; justify-items: center; gap: 2px; align-self: start; padding-top: 9px; }
-.badge-lockup { color: var(--navy); }
-.badge-track { font-size: 9px; letter-spacing: .13em; text-transform: uppercase; }
-.badge-track { margin-top: 4px; color: #5b4119; }
+.badge { display: block; width: min(100%, 400px); height: auto; margin-inline: auto; }
 figcaption { margin-top: 9px; color: var(--muted); font-size: 13px; text-align: center; }
 .contact { display: flex; align-items: center; gap: 30px; }
 .contact img { border-radius: 50%; object-fit: cover; background: #edf5fc; }
