@@ -5,6 +5,7 @@
   --blue: #78571d;
   --navy: #101419;
   --gold: #dfc087;
+  --accent-gold: #ad8b51;
   --muted: #4b5460;
   --line: #e6dfd4;
 }
@@ -18,8 +19,13 @@ button { font: inherit; cursor: pointer; }
 .skip:focus { top: 1rem; }
 .header-inner { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .brand { display: inline-flex; gap: 15px; align-items: center; color: var(--navy); }
-.brand img { object-fit: contain; filter: brightness(0) saturate(100%) invert(75%) sepia(32%) saturate(513%) hue-rotate(354deg) brightness(101%); }
-.brand span { padding-left: 15px; border-left: 1px solid var(--line); font-size: 11px; font-weight: 700; letter-spacing: .16em; }
+.brand-logo {
+  width: 116px;
+  height: 40px;
+  background-color: var(--accent-gold);
+  mask: url("assets/fluunt-logo.png") center / contain no-repeat;
+}
+.brand-label { padding-left: 15px; border-left: 1px solid var(--line); font-size: 11px; font-weight: 700; letter-spacing: .16em; }
 nav { display: flex; align-items: center; gap: 30px; font-size: 14px; }
 nav a:hover, .footer a:hover { color: var(--blue); text-decoration: underline; }
 .nav-contact { color: var(--blue); border: 1px solid var(--line); padding: 11px 17px; }
@@ -51,7 +57,7 @@ h3 { font-size: 24px; font-weight: 600; letter-spacing: -.035em; margin-bottom: 
 .section-head > p, .card > p:not(.eyebrow), .contact p:not(.eyebrow), .approach .wrap > p:not(.eyebrow) { color: var(--muted); line-height: 1.65; }
 .section-head > p:not(.eyebrow) { max-width: 660px; }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-block: 28px; }
-.card { border: 1px solid var(--line); border-top: 3px solid #ad8b51; padding: 23px; }
+.card { border: 1px solid var(--line); border-top: 3px solid var(--accent-gold); padding: 23px; }
 .card p { margin-bottom: 0; }
 details { border-top: 1px solid #cbbda6; border-bottom: 1px solid #cbbda6; }
 summary { cursor: pointer; padding: 15px 0; font-weight: 650; color: var(--blue); }
@@ -148,7 +154,7 @@ figcaption { margin-top: 9px; color: var(--muted); font-size: 13px; text-align: 
   .header-inner { flex-wrap: wrap; padding-block: 12px; gap: 8px; }
   nav { width: 100%; flex-wrap: wrap; font-size: 13px; }
   summary span { float: none; display: block; padding-left: 18px; }
-  .brand img { width: 92px; height: 32px; }
+  .brand-logo { width: 92px; height: 32px; }
   .contact { flex-direction: column; align-items: flex-start; }
   .contact img { width: 100px; height: 100px; }
 }
