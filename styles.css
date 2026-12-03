@@ -18,10 +18,6 @@ button { font: inherit; cursor: pointer; }
 .wrap { width: min(1190px, calc(100% - 88px)); margin-inline: auto; }
 .skip { position: absolute; left: 1rem; top: -5rem; z-index: 31; background: white; padding: 1rem; }
 .skip:focus { top: 1rem; }
-.topbar { color: var(--navy); background: var(--accent-gold); font-size: 11px; letter-spacing: .03em; }
-.topbar-inner { min-height: 36px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.topbar a { white-space: nowrap; }
-.topbar a:hover { text-decoration: underline; }
 .header {
   position: sticky;
   top: 0;
@@ -120,7 +116,6 @@ figure { margin: 0; }
   .brand { gap: 9px; }
   .brand-logo { width: 100px; }
   .brand-label { padding-left: 9px; font-size: 9px; }
-  .topbar-inner { min-height: 30px; }
   .menu-ready .header-inner { position: relative; flex-wrap: nowrap; padding-block: 0; }
   .menu-ready .mobile-contact {
     display: inline-flex;
