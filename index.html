@@ -7,17 +7,30 @@
   <meta name="theme-color" content="#101419">
   <title>FLUUNT Academy | Ausbildung professioneller Coaches</title>
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
-  <link rel="stylesheet" href="styles.css?v=badge-caption">
+  <link rel="stylesheet" href="styles.css?v=sticky-header">
+  <script src="navigation.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span>Peter Krisch · FLUUNT Academy</span>
+      <a href="mailto:info@fluunt.de">info@fluunt.de ↗</a>
+    </div>
+  </div>
   <header class="header">
     <div class="wrap header-inner">
       <a class="brand" href="#" aria-label="FLUUNT Academy Startseite">
         <span class="brand-logo" aria-hidden="true"></span>
         <span class="brand-label">ACADEMY</span>
       </a>
-      <nav aria-label="Hauptnavigation">
+      <a class="mobile-contact" href="#kontakt">Kontakt ↗</a>
+      <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Menü öffnen" hidden>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <nav id="main-navigation" aria-label="Hauptnavigation">
         <a href="#ausbildung">Ausbildung</a>
         <a href="#abschluss">Abschluss</a>
         <a href="#ausbildungsleitung">Ausbildungsleitung</a>
