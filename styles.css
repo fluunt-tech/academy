@@ -18,14 +18,30 @@ button { font: inherit; cursor: pointer; }
 .skip { position: absolute; left: 1rem; top: -5rem; z-index: 3; background: white; padding: 1rem; }
 .skip:focus { top: 1rem; }
 .header-inner { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.brand { display: inline-flex; gap: 15px; align-items: center; color: var(--navy); }
+.brand {
+  position: relative;
+  display: block;
+  width: 130px;
+  flex: none;
+  aspect-ratio: 2365 / 702;
+  color: var(--accent-gold);
+}
 .brand-logo {
-  width: 116px;
-  height: 40px;
-  background-color: var(--accent-gold);
+  position: absolute;
+  inset: 0;
+  background-color: currentColor;
   mask: url("assets/fluunt-logo.png") center / contain no-repeat;
 }
-.brand-label { padding-left: 15px; border-left: 1px solid var(--line); font-size: 11px; font-weight: 700; letter-spacing: .16em; }
+.brand-label {
+  position: absolute;
+  /* The F starts at x=798 in the 2365px-wide source image. */
+  left: 33.74%;
+  top: 76%;
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .18em;
+}
 nav { display: flex; align-items: center; gap: 30px; font-size: 14px; }
 nav a:hover, .footer a:hover { color: var(--blue); text-decoration: underline; }
 .nav-contact { color: var(--blue); border: 1px solid var(--line); padding: 11px 17px; }
@@ -128,8 +144,8 @@ figure { margin: 0; }
   letter-spacing: -.035em;
 }
 .badge-brand { display: grid; justify-items: center; gap: 2px; align-self: start; padding-top: 9px; }
-.badge-brand img { object-fit: contain; filter: brightness(0); }
-.badge-academy, .badge-track { font-size: 9px; letter-spacing: .13em; text-transform: uppercase; }
+.badge-lockup { color: var(--navy); }
+.badge-track { font-size: 9px; letter-spacing: .13em; text-transform: uppercase; }
 .badge-track { margin-top: 4px; color: #5b4119; }
 figcaption { margin-top: 9px; color: var(--muted); font-size: 13px; text-align: center; }
 .contact { display: flex; align-items: center; gap: 30px; }
@@ -154,7 +170,7 @@ figcaption { margin-top: 9px; color: var(--muted); font-size: 13px; text-align: 
   .header-inner { flex-wrap: wrap; padding-block: 12px; gap: 8px; }
   nav { width: 100%; flex-wrap: wrap; font-size: 13px; }
   summary span { float: none; display: block; padding-left: 18px; }
-  .brand-logo { width: 92px; height: 32px; }
+  .header .brand { width: 112px; }
   .contact { flex-direction: column; align-items: flex-start; }
   .contact img { width: 100px; height: 100px; }
 }
