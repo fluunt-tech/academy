@@ -4,7 +4,7 @@
   font-family: "Helvetica Neue", Arial, sans-serif;
   --blue: #0066bf;
   --navy: #062d50;
-  --yellow: #fedc00;
+  --yellow: #f5c040;
   --hero-yellow: #fff1a3;
   --header-height: 84px;
   --muted: #4a6378;
@@ -33,7 +33,7 @@ button { font: inherit; cursor: pointer; }
 .brand-logo {
   width: 130px;
   aspect-ratio: 2365 / 702;
-  background-color: var(--blue);
+  background: linear-gradient(90deg, var(--yellow) 30%, var(--navy) 30%);
   mask: url("assets/fluunt-logo.png") center / contain no-repeat;
 }
 .brand-label {
@@ -47,7 +47,8 @@ button { font: inherit; cursor: pointer; }
 }
 nav { display: flex; align-items: center; gap: 30px; font-size: 14px; }
 nav a:hover, .footer a:hover { color: var(--blue); text-decoration: underline; }
-.nav-contact { color: var(--blue); border: 1px solid var(--line); padding: 11px 17px; }
+.nav-contact { color: var(--navy); background: var(--yellow); padding: 11px 17px; }
+nav .nav-contact:hover { color: var(--navy); background: #ffda72; }
 .hero { background: var(--hero-yellow); color: var(--navy); overflow: hidden; }
 .hero-inner { position: relative; min-height: 540px; isolation: isolate; display: flex; align-items: center; }
 .hero-image {
@@ -66,14 +67,8 @@ h1, h2, h3, p { margin-top: 0; }
 h1 { margin-bottom: 22px; font-size: clamp(42px, 5.8vw, 81px); font-weight: 500; line-height: .99; letter-spacing: -.066em; }
 h1 em { font-style: normal; color: var(--navy); }
 .hero-copy > p:not(.eyebrow) { max-width: 515px; line-height: 1.65; color: var(--navy); margin-bottom: 28px; }
-.button { display: inline-flex; gap: 28px; align-items: center; background: var(--blue); color: white; padding: 14px 18px; font-weight: 650; font-size: 14px; }
-.button:hover { background: #004e98; }
-.button.light { color: var(--navy); background: white; }
-.button.light:hover { background: #fff4ad; }
-.hero .button.light { background: var(--navy); color: #fff; }
-.hero .button.light:hover { background: #124571; }
-.contact-panel .button.light { background: var(--yellow); }
-.contact-panel .button.light:hover { background: #ffe968; }
+.button { display: inline-flex; gap: 28px; align-items: center; background: var(--yellow); color: var(--navy); border: 1px solid var(--navy); padding: 14px 18px; font-weight: 650; font-size: 14px; }
+.button:hover { background: #ffda72; }
 h2 { font-size: clamp(32px, 4vw, 51px); letter-spacing: -.052em; line-height: 1.05; font-weight: 500; margin-bottom: 14px; }
 h3 { font-size: 24px; font-weight: 600; letter-spacing: -.035em; margin-bottom: 10px; }
 .modules, .contact, .approach { padding-block: 70px; }
@@ -107,7 +102,7 @@ figure { margin: 0; }
   .wrap { width: calc(100% - 36px); }
   :root { --header-height: 70px; }
   nav { gap: 13px; }
-  .nav-contact { border: 0; padding: 0; }
+  .nav-contact { padding: 8px 11px; }
   .hero-inner { min-height: 420px; }
   .hero-image { inset: 0 -18px 0 28%; opacity: .28; }
   .cards, .certificate-layout { grid-template-columns: 1fr; }
@@ -127,7 +122,9 @@ figure { margin: 0; }
     min-height: 44px;
     margin-left: auto;
     white-space: nowrap;
-    color: var(--blue);
+    color: var(--navy);
+    background: var(--yellow);
+    padding-inline: 5px;
     font-size: 12px;
   }
   .menu-ready .menu-toggle {
