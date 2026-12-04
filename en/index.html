@@ -9,7 +9,7 @@
   <link rel="alternate" hreflang="de" href="https://academy.fluunt.de/">
   <link rel="alternate" hreflang="en" href="https://academy.fluunt.de/en/">
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-fluunt.png">
-  <link rel="stylesheet" href="../styles.css?v=overview-bar">
+  <link rel="stylesheet" href="../styles.css?v=inline-booking">
   <script src="../navigation.js" defer></script>
   <script type="module" src="../hero-motion.js?v=65"></script>
 </head>
@@ -133,9 +133,14 @@
         <h2>Is this training right for you?</h2>
         <p>In an introductory call, we discuss your goals, your previous experience and what your training could look like.</p>
         <div class="hero-actions">
-          <a class="button" href="https://calendly.com/fluunt/chemistry-call">Book an introductory call <span aria-hidden="true">↗</span></a>
+          <a class="button" href="#termin">Book an introductory call <span aria-hidden="true">↗</span></a>
           <a class="hero-link" href="mailto:info@fluunt.de?subject=FLUUNT%20Academy">Send an email ↗</a>
         </div>
+        <section class="booking" id="termin" aria-labelledby="booking-title">
+          <h2 id="booking-title">Book a call</h2>
+          <iframe class="booking-calendar" src="https://calendly.com/fluunt/chemistry-call?embed_domain=academy.fluunt.de&amp;embed_type=Inline&amp;hide_event_type_details=1" title="Introductory call with Peter Krisch on Calendly" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <p class="booking-fallback">Can’t see the calendar? <a href="https://calendly.com/fluunt/chemistry-call" target="_blank" rel="noopener noreferrer">Book directly on Calendly ↗</a></p>
+        </section>
       </div>
     </section>
   </main>
