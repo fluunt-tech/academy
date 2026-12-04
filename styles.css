@@ -73,6 +73,7 @@ nav .nav-contact:hover { color: var(--ink); background: #ffda72; }
 .dot { display: inline-block; width: 7px; height: 7px; margin-right: 7px; border-radius: 50%; background: var(--yellow); }
 h1, h2, h3, p { margin-top: 0; }
 h1 { margin-bottom: 22px; font-size: clamp(42px, 5.8vw, 72px); font-weight: 500; line-height: .99; letter-spacing: -.066em; }
+h1 { color: #856000; }
 h1 em { font-style: normal; }
 .hero-copy > p:not(.eyebrow) { max-width: 515px; line-height: 1.65; color: var(--muted); margin-bottom: 28px; }
 .button { display: inline-flex; gap: 28px; align-items: center; background: var(--yellow); color: var(--ink); border: 1px solid var(--ink); padding: 14px 18px; font-weight: 650; font-size: 14px; }
