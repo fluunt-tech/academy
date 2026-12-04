@@ -9,8 +9,9 @@
   <link rel="alternate" hreflang="de" href="https://academy.fluunt.de/">
   <link rel="alternate" hreflang="en" href="https://academy.fluunt.de/en/">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-fluunt.png">
-  <link rel="stylesheet" href="styles.css?v=hero-typography">
+  <link rel="stylesheet" href="styles.css?v=coaching-motion">
   <script src="navigation.js" defer></script>
+  <script type="module" src="hero-motion.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
@@ -47,7 +48,10 @@
             <a class="hero-link" href="#kontakt">Interesse anmelden ↗</a>
           </div>
         </div>
-        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-image" aria-hidden="true">
+          <video muted loop playsinline preload="none" data-src="assets/hero-coaching.mp4"></video>
+        </div>
+        <button class="hero-motion" type="button" aria-label="Banner-Video pausieren" hidden>Pause</button>
       </div>
     </section>
     <section id="ausbildung" class="wrap modules" aria-labelledby="program-title">
