@@ -231,3 +231,15 @@ figure { margin: 0; }
   .brand-logo { width: 88px; }
   .brand-label { padding-left: 7px; }
 }
+
+.fluunt-overview { background: var(--surface); border-bottom: 1px solid #e3ded5; }
+.fluunt-overview a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  color: var(--ink);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.fluunt-overview a:hover { text-decoration-thickness: 2px; }
