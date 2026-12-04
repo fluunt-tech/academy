@@ -117,8 +117,8 @@ h1 em { font-style: normal; }
 .hero-copy > p:not(.eyebrow) { max-width: 515px; line-height: 1.65; color: var(--muted); margin-bottom: 28px; }
 .button { display: inline-flex; gap: 28px; align-items: center; background: var(--button-pink); color: var(--on-pink); border: 1px solid transparent; padding: 14px 18px; font-weight: 600; font-size: 14px; }
 .button:hover { background: var(--pink-hover); }
-h2 { font-size: clamp(32px, 4vw, 51px); letter-spacing: -.052em; line-height: 1.05; font-weight: 500; margin-bottom: 14px; }
-h3 { font-size: 24px; font-weight: 600; letter-spacing: -.035em; margin-bottom: 10px; }
+h2 { font-size: clamp(32px, 4vw, 51px); letter-spacing: -.052em; line-height: 1.05; font-weight: 400; margin-bottom: 14px; }
+h3 { font-size: 24px; font-weight: 400; letter-spacing: -.035em; margin-bottom: 10px; }
 .modules, .contact, .approach { padding-block: 70px; }
 .section-head > p:not(.eyebrow), .card > p:not(.eyebrow), .contact p:not(.eyebrow), .approach .wrap > p:not(.eyebrow) { color: var(--muted); line-height: 1.65; }
 .section-head > p:not(.eyebrow) { max-width: 660px; }
