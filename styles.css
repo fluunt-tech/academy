@@ -32,8 +32,17 @@ button { font: inherit; cursor: pointer; }
 .brand-logo {
   width: 130px;
   aspect-ratio: 2365 / 702;
-  background: linear-gradient(90deg, var(--yellow) 30%, var(--navy) 30%);
+  position: relative;
+  background: url("assets/fluunt-logo.png") center / contain no-repeat;
+}
+.brand-logo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--navy);
   mask: url("assets/fluunt-logo.png") center / contain no-repeat;
+  /* The symbol occupies the left 26%; the wordmark starts at 34%. */
+  clip-path: inset(0 0 0 30%);
 }
 .brand-label {
   border-left: 1px solid var(--line);
