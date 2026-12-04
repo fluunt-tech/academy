@@ -79,7 +79,7 @@ nav { display: flex; align-items: center; gap: 30px; font-size: 14px; }
 nav a:hover, .footer a:hover { color: var(--ink); text-decoration: underline; }
 .nav-contact { color: var(--on-pink); background: var(--button-pink); padding: 11px 17px; }
 nav .nav-contact:hover { color: var(--on-pink); background: var(--pink-hover); }
-.hero { background: var(--surface); color: var(--ink); overflow: hidden; }
+.hero { position: relative; background: var(--surface); color: var(--ink); overflow: hidden; }
 .hero-inner { position: relative; min-height: var(--hero-min-height); isolation: isolate; display: flex; align-items: center; }
 .hero-image {
   position: absolute;
@@ -98,7 +98,8 @@ nav .nav-contact:hover { color: var(--on-pink); background: var(--pink-hover); }
 .hero-motion {
   position: absolute;
   top: 10px;
-  right: 0;
+  right: 18px;
+  z-index: 1;
   min-height: 32px;
   padding: 4px 10px;
   border: 1px solid transparent;
@@ -141,8 +142,9 @@ figure { margin: 0; }
 .badge-image { display: block; width: min(100%, 340px); height: auto; margin-inline: auto; }
 .contact { display: flex; align-items: center; gap: 30px; }
 .contact img { border-radius: 50%; object-fit: cover; background: #edf5fc; }
-.footer { display: flex; flex-wrap: wrap; gap: 10px 24px; border-top: 1px solid var(--line); color: var(--muted); padding-block: 20px; font-size: 13px; }
-.footer span { margin-right: auto; }
+.footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 25px; font-size: 14px; }
+.footer nav { display: flex; width: auto; gap: 8px 18px; flex-wrap: wrap; }
+.footer a { text-decoration: underline; text-underline-offset: .23em; }
 .contact img { flex: 0 0 auto; }
 .contact-panel { padding-block: 58px; background: var(--surface); color: var(--ink); }
 .contact-panel p { color: var(--muted); line-height: 1.65; max-width: 600px; }
@@ -165,7 +167,7 @@ figure { margin: 0; }
   }
   .hero-image video { object-position: 56% 40%; }
   .hero-image::after { background: linear-gradient(180deg, var(--surface), #f6f4ef00 30%); }
-  .hero-motion { top: auto; right: 0; bottom: 10px; }
+  .hero-motion { top: auto; bottom: 10px; }
   .cards, .certificate-layout { grid-template-columns: 1fr; }
   .certificate-layout { gap: 28px; }
   .modules, .contact, .approach { padding-block: 48px; }
