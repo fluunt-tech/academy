@@ -106,6 +106,9 @@ figure { margin: 0; }
 .contact img { flex: 0 0 auto; }
 .contact-panel { padding-block: 58px; background: var(--surface); color: var(--ink); }
 .contact-panel p { color: var(--muted); line-height: 1.65; max-width: 600px; }
+@media (max-width: 900px) {
+  nav { gap: 16px; }
+}
 @media (max-width: 760px) {
   .wrap { width: calc(100% - 36px); }
   :root { --header-height: 70px; --hero-min-height: 540px; }
