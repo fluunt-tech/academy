@@ -172,6 +172,7 @@ figure { margin: 0; }
   .hero-motion { top: auto; bottom: 10px; }
   .cards, .certificate-layout { grid-template-columns: 1fr; }
   .certificate-layout { gap: 28px; }
+  .badge-image { width: min(100%, 240px); }
   .modules, .contact, .approach { padding-block: 48px; }
 }
 @media (max-width: 700px) {
