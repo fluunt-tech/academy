@@ -258,5 +258,3 @@ figure { margin: 0; }
 }
 
 .footer-contact { display: grid; gap: 6px; }
-.footer-contact .phone-contact { display: grid; justify-items: start; gap: 2px; }
-.footer-contact small { color: var(--muted); font-size: 13px; }
