@@ -256,5 +256,3 @@ figure { margin: 0; }
   aspect-ratio: 1;
   object-fit: contain;
 }
-
-.footer-contact { display: grid; gap: 6px; }
