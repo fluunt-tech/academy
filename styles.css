@@ -155,10 +155,10 @@ figure { margin: 0; }
 }
 @media (max-width: 760px) {
   .wrap { width: calc(100% - 36px); }
-  :root { --header-height: 70px; --hero-min-height: 540px; }
+  :root { --header-height: 70px; }
   nav { gap: 13px; }
   .nav-contact { padding: 8px 11px; }
-  .hero-inner { align-items: flex-start; }
+  .hero-inner { min-height: 0; align-items: flex-start; }
   .hero-copy { padding: 34px 0 171px; }
   .hero h1 { font-size: clamp(36px, 5.8vw, 44px); }
   .hero-copy > p:not(.eyebrow) { font-size: 15px; margin-bottom: 20px; }
@@ -220,9 +220,7 @@ figure { margin: 0; }
   .menu-ready .menu-toggle[aria-expanded="true"] + nav { display: grid; gap: 0; }
   .menu-ready nav a { padding-block: 12px; }
 }
-@media (max-width: 420px) {
-  :root { --hero-min-height: 600px; }
-}
+
 @media (max-width: 700px) {
   .contact { gap: 20px; }
   .contact > img { width: 100px; height: 100px; }
