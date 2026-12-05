@@ -260,3 +260,5 @@ figure { margin: 0; }
 
 .certification-details { margin-top: 16px; }
 .certification-details p:last-child { margin-bottom: 16px; }
+
+.button, .hero-link, .nav-contact, .mobile-contact { column-gap: .6em; }
