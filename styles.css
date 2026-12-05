@@ -141,7 +141,7 @@ th[scope="row"] { text-align: left; }
 .certificate-layout p:not(.eyebrow) { color: var(--muted); line-height: 1.65; }
 figure { margin: 0; }
 .badge-image { display: block; width: min(100%, 340px); height: auto; margin-inline: auto; }
-.contact { display: flex; align-items: center; gap: 30px; }
+.contact { display: flex; align-items: flex-start; gap: 30px; }
 .contact > img { border-radius: 50%; object-fit: cover; background: #edf5fc; }
 .contact p + p { margin-top: 12px; }
 .footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 25px; font-size: 14px; }
@@ -224,12 +224,12 @@ figure { margin: 0; }
   :root { --hero-min-height: 600px; }
 }
 @media (max-width: 700px) {
-  .contact { align-items: flex-start; gap: 20px; }
+  .contact { gap: 20px; }
   .contact > img { width: 100px; height: 100px; }
 }
 @media (max-width: 460px) {
   summary span { float: none; display: block; padding-left: 18px; }
-  .contact { flex-direction: column; align-items: flex-start; }
+  .contact { flex-direction: column; }
 }
 @media (max-width: 360px) {
   :lang(en) .hero h1 { font-size: clamp(29px, 9.5vw, 36px); }
