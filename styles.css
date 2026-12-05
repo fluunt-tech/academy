@@ -257,3 +257,6 @@ figure { margin: 0; }
   aspect-ratio: 1;
   object-fit: contain;
 }
+
+.certification-details { margin-top: 16px; }
+.certification-details p:last-child { margin-bottom: 16px; }
