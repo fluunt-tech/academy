@@ -276,3 +276,6 @@ figure { margin: 0; }
 }
 .program-contact { margin-top: 18px; }
 .program-card-copy .button span, .program-contact span { font-family: "DejaVu Sans", sans-serif; }
+
+.certificate-badge-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; width: min(100%, 520px); margin-inline: auto; }
+.certificate-badge-pair figcaption { margin-top: 6px; color: var(--muted); font-size: 13px; text-align: center; }
