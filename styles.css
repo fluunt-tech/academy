@@ -270,7 +270,7 @@ figure { margin: 0; }
 .program-card-copy .button { margin-top: auto; }
 .program-photo { display: block; width: min(100%, 660px); height: auto; margin-block: 24px; }
 @media (min-width: 900px) {
-  .program-intro { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+  .program-intro { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
   .program-photo { width: 100%; margin-block: 0; }
 }
 .program-detail h1 { font-size: clamp(36px, 5vw, 60px); line-height: 1.08; letter-spacing: -.04em; }
