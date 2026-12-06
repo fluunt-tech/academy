@@ -260,3 +260,19 @@ figure { margin: 0; }
 .certification-details p:last-child { margin-bottom: 16px; }
 
 .button, .hero-link, .nav-contact, .mobile-contact { column-gap: .6em; }
+
+.program-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.program-card { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+.program-card > img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; }
+.program-card-copy { display: flex; flex-direction: column; flex: 1; align-items: flex-start; gap: 12px; padding: clamp(18px, 3vw, 28px); }
+.program-card-copy h3, .program-card-copy p { margin: 0; }
+.program-card-copy p { color: var(--muted); }
+.program-topics { font-size: .92em; }
+.program-card-copy .button { margin-top: auto; }
+.program-detail h1 { font-size: clamp(36px, 5vw, 60px); line-height: 1.08; letter-spacing: -.04em; }
+.curriculum > p { padding-block: 0 14px; color: var(--muted); }
+@media (max-width: 760px) {
+  .program-cards { grid-template-columns: 1fr; }
+}
+.program-contact { margin-top: 18px; }
+.program-card-copy .button span, .program-contact span { font-family: "DejaVu Sans", sans-serif; }
