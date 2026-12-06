@@ -26,7 +26,7 @@
   <meta name="twitter:image:alt" content="FLUUNT | ACADEMY · Zwei Personen im Coaching-Gespräch">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://academy.fluunt.de/#webpage", "url": "https://academy.fluunt.de/", "name": "Professionelle Coaching-Ausbildungen | FLUUNT Academy", "inLanguage": "de", "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": "https://academy.fluunt.de/assets/social-preview-branded.jpg", "width": 1200, "height": 630, "caption": "FLUUNT | ACADEMY · Zwei Personen im Coaching-Gespräch"}, "description": "Coaching-Ausbildungen mit Peter Krisch (ICF PCC). Entdecke die Spezialisierungen Job & Career Coach und Tech Team Coach."}</script>
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-fluunt.png">
-  <link rel="stylesheet" href="styles.css?v=academy-button-pink&amp;network=1">
+  <link rel="stylesheet" href="styles.css?v=academy-button-pink&amp;network=2">
   <script src="navigation.js" defer></script>
   <script type="module" src="hero-motion.js?v=65"></script>
   <script defer src="/email-contact.js"></script>
@@ -161,10 +161,36 @@
     <div class="wrap">
       <h2 id="fluunt-network-title">FLUUNT entdecken</h2>
       <ul>
-        <li><a class="network-home" href="https://fluunt.de/">FLUUNT Übersicht <span aria-hidden="true">↗</span></a></li>
-        <li><a class="network-academy" href="https://academy.fluunt.de/" aria-current="page">FLUUNT Academy <span aria-hidden="true">↗</span></a></li>
+        <li>
+          <details class="network-home">
+            <summary>FLUUNT Übersicht <span aria-hidden="true">⌄</span></summary>
+            <ul class="network-subpages">
+              <li><a href="https://fluunt.de/">Übersicht <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://fluunt.de/legal/">Impressum und Datenschutz <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="network-academy">
+            <summary>FLUUNT Academy <span aria-hidden="true">⌄</span></summary>
+            <ul class="network-subpages">
+              <li><a href="https://academy.fluunt.de/" aria-current="page">Übersicht <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://academy.fluunt.de/job-career-coach/">Job &amp; Career Coach <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://academy.fluunt.de/tech-team-coach/">Tech Team Coach <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </details>
+        </li>
         <li><a class="network-interim" href="https://interim.fluunt.de/">FLUUNT Interim <span aria-hidden="true">↗</span></a></li>
-        <li><a class="network-advisory" href="https://advisory.fluunt.de/">FLUUNT Advisory <span aria-hidden="true">↗</span></a></li>
+        <li>
+          <details class="network-advisory">
+            <summary>FLUUNT Advisory <span aria-hidden="true">⌄</span></summary>
+            <ul class="network-subpages">
+              <li><a href="https://advisory.fluunt.de/">Übersicht <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://advisory.fluunt.de/flow-intelligence/">Flow Intelligence™ <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://advisory.fluunt.de/flow-intelligence-workshop/">Flow Intelligence™ Workshop <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </details>
+        </li>
       </ul>
     </div>
   </nav>
@@ -179,5 +205,6 @@
       <a href="https://fluunt.de/legal/">Impressum &amp; Datenschutz</a>
     </nav>
   </footer>
+  <script src="/fluunt-network.js" defer></script>
 </body>
 </html>
