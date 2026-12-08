@@ -308,5 +308,6 @@ figure { margin: 0; }
   .fluunt-network .network-subpages { position: absolute; z-index: 3; inset: auto 0 100%; box-shadow: 0 -6px 16px #22282d1a; }
 }
 
+[aria-labelledby="faq-title"] { border-block-start: 1px solid #ded9ce; }
 [aria-labelledby="faq-title"] > details { margin-top: 0; border-block-end: 0; }
 [aria-labelledby="faq-title"] > details:first-of-type { border-block-start: 0; }
