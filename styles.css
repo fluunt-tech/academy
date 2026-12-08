@@ -146,7 +146,7 @@ figure { margin: 0; }
 .contact > img { border-radius: 50%; object-fit: cover; background: #edf5fc; }
 .contact p + p { margin-top: 12px; }
 .footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 25px; font-size: 14px; }
-.footer nav { display: flex; width: auto; gap: 8px 18px; flex-wrap: wrap; }
+.footer nav.footer-links { display: block; }
 .footer a { text-decoration: underline; text-underline-offset: .23em; }
 .contact > img { flex: 0 0 auto; }
 .contact-panel { padding-block: 58px; background: var(--surface); color: var(--ink); }
