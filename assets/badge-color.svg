@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="career-magenta" color-interpolation-filters="sRGB">
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues="0 .25 .525 .769 1"/>
+      <feFuncB type="table" tableValues="0 .27 .52 .75 1"/>
+    </feComponentTransfer>
+  </filter>
+</svg>

@@ -141,6 +141,7 @@ th[scope="row"] { text-align: left; }
 .certificate-layout p:not(.eyebrow) { color: var(--muted); line-height: 1.65; }
 figure { margin: 0; }
 .badge-image { display: block; width: min(100%, 340px); height: auto; margin-inline: auto; }
+.badge-image--tech-team { filter: url("assets/badge-color.svg#career-magenta"); }
 .contact { display: flex; align-items: flex-start; gap: 30px; }
 .contact > img { border-radius: 50%; object-fit: cover; background: #edf5fc; }
 .contact p + p { margin-top: 12px; }
