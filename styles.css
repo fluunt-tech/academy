@@ -316,3 +316,14 @@ figure { margin: 0; }
 
 /* Compensate for the transparent border in the official PCC image. */
 .certification-badges .pcc-badge { transform: scale(1.17); }
+
+@media (max-width: 700px) {
+  .menu-ready nav .language-switch {
+    justify-self: start;
+    margin-block: 4px;
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    font-size: 12px;
+    font-weight: 600;
+  }
+}
