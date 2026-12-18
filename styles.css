@@ -269,20 +269,7 @@ figure { margin: 0; }
 .program-card-copy p { color: var(--muted); }
 .program-topics { font-size: .92em; }
 .program-card-copy > .button { margin-top: auto; }
-.program-card-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 28px;
-  width: 100%;
-  margin-top: auto;
-}
-.program-card-actions .hero-link {
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--line);
-  text-decoration: none;
-}
-.program-card-actions .hero-link:hover { border-bottom-color: currentColor; }
+.program-card-actions { width: 100%; margin-top: auto; }
 .program-photo { display: block; width: min(100%, 660px); height: auto; margin-block: 24px; }
 @media (min-width: 900px) {
   .program-intro { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
