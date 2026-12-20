@@ -8,6 +8,7 @@ const closeLabel = english ? "Close menu" : "Menü schließen";
 
 function arrangeLinks() {
   const language = nav.querySelector(".language-switch");
+  if (!language) return;
   const contact = nav.querySelector(".nav-contact");
   if (mobile.matches) contact.after(language);
   else language.after(contact);
